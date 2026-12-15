@@ -46,7 +46,7 @@ def quote(price_per_hour, play_date, start_hour, hours):
         lines.append({"hour": hour, "rate": rate})
         subtotal += rate
 
-    gst = int(subtotal * GST_PERCENT / 100)
+    gst = (subtotal * GST_PERCENT + 50) // 100
 
     return {
         "lines": lines,
