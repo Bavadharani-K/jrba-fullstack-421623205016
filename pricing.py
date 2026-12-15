@@ -11,7 +11,7 @@ GST_PERCENT = 18
 
 
 def is_peak(hour):
-    return hour > PEAK_FROM
+    return hour >= PEAK_FROM
 
 
 def is_weekend(play_date):
