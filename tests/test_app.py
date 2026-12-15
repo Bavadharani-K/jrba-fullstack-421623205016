@@ -33,3 +33,7 @@ def test_quote_weekday_morning():
 
 def test_saturday_6pm_is_peak():
     assert pricing.hourly_rate(1200, "2026-12-12", 18) == 1600
+
+
+def test_9pm_one_hour_booking_is_allowed():
+    assert pricing.check_slot(21, 1) is None
