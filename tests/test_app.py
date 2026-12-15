@@ -45,3 +45,60 @@ def test_cricket_net_gst_rounds_half_up():
     assert result["subtotal"] == 375
     assert result["gst"] == 68
     assert result["total"] == 443
+
+
+def test_quote_saturday_peak_api(client):
+    response = client.get(
+        "/api/quote?court_id=1&date=2026-12-12&start_hour=18&hours=2"
+    )
+
+    assert response.status_code == 200
+    data = response.get_json()
+    assert data["subtotal"] == 3200
+    assert data["gst"] == 576
+    assert data["total"] == 3776
+
+
+def test_quote_9pm_one_hour_api(client):
+    response = client.get(
+        "/api/quote?court_id=4&date=2026-12-15&start_hour=21&hours=1"
+    )
+
+    assert response.status_code == 200
+    assert response.get_json()["total"] == 590
+
+
+def test_quote_invalid_closing_time(client):
+    response = client.get(
+        "/api/quote?court_id=3&date=2026-12-14&start_hour=20&hours=3"
+    )
+
+    assert response.status_code == 400
+
+
+def test_quote_unknown_court(client):
+    response = client.get(
+        "/api/quote?court_id=999&date=2026-12-14&start_hour=10&hours=1"
+    )
+
+    assert response.status_code == 404
+
+
+def test_customer_login_success(client):
+    response = login(client, "arun@example.com", "Arun@2026")
+
+    assert response.status_code == 200
+
+
+def test_my_bookings_requires_login(client):
+    response = client.get("/api/bookings/mine")
+
+    assert response.status_code == 401
+
+
+def test_customer_cannot_access_admin_bookings(client):
+    login(client, "arun@example.com", "Arun@2026")
+
+    response = client.get("/api/admin/bookings")
+
+    assert response.status_code == 403

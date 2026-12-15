@@ -1,0 +1,35 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="20T8qRTSpjLrod_r5mN-">
+    <mxGraphModel dx="1140" dy="543" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sXLVhZbkdY1VSZm9MANk-13" edge="1" parent="1" source="sXLVhZbkdY1VSZm9MANk-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="sXLVhZbkdY1VSZm9MANk-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sXLVhZbkdY1VSZm9MANk-15" connectable="0" parent="sXLVhZbkdY1VSZm9MANk-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;code&gt;1 to many&lt;/code&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1703" as="geometry">
+            <mxPoint x="1" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sXLVhZbkdY1VSZm9MANk-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;div&gt;USERS&lt;/div&gt;&lt;div&gt;------------------&lt;/div&gt;&lt;div&gt;PK&amp;nbsp; id&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; name&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; email (UNIQUE)&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; password_hash&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; role&lt;/div&gt;" vertex="1">
+          <mxGeometry height="136" width="240" x="-37" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="sXLVhZbkdY1VSZm9MANk-14" edge="1" parent="1" source="sXLVhZbkdY1VSZm9MANk-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="sXLVhZbkdY1VSZm9MANk-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sXLVhZbkdY1VSZm9MANk-16" connectable="0" parent="sXLVhZbkdY1VSZm9MANk-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;code&gt;1 to many&lt;/code&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0528" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sXLVhZbkdY1VSZm9MANk-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;div&gt;COURTS&lt;/div&gt;&lt;div&gt;------------------&lt;/div&gt;&lt;div&gt;PK&amp;nbsp; id&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; name (UNIQUE)&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; sport&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; price_per_hour&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; is_active&lt;/div&gt;" vertex="1">
+          <mxGeometry height="136" width="221" x="335" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="sXLVhZbkdY1VSZm9MANk-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;div&gt;BOOKINGS&lt;/div&gt;&lt;div&gt;------------------&lt;/div&gt;&lt;div&gt;PK&amp;nbsp; id&lt;/div&gt;&lt;div&gt;FK&amp;nbsp; user_id&lt;/div&gt;&lt;div&gt;FK&amp;nbsp; court_id&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; play_date&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; start_hour&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; hours&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; amount&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; status&lt;/div&gt;" vertex="1">
+          <mxGeometry height="190" width="310" x="111" y="374" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
