@@ -3,9 +3,13 @@
 // Works in the browser (as a normal <script>) and in Node.js (for tests).
 
 function todayISO(now) {
-  // Today's date in India as YYYY-MM-DD - the default value of the date box
   now = now || new Date();
-  return now.toISOString().slice(0, 10);
+
+  const indiaDate = new Date(
+    now.toLocaleString("en-US", { timeZone: "Asia/Kolkata" })
+  );
+
+  return `${indiaDate.getFullYear()}-${String(indiaDate.getMonth() + 1).padStart(2, "0")}-${String(indiaDate.getDate()).padStart(2, "0")}`;
 }
 
 function slotLabel(hour) {
